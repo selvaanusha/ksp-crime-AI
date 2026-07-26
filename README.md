@@ -66,3 +66,9 @@ ksp-crime-ai/
 ## 📜 License
 
 This project was developed for educational and research purposes.
+
+## 🎥 Project Demo
+
+Watch the project demo here:
+
+🔗 https://drive.google.com/file/d/1OhYkb3ryr5-fVlprMJVBBALVlEtKX1ST/view?usp=drivesdk
